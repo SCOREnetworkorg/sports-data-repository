@@ -1,0 +1,15 @@
+market,delta_pct,ci95_low,ci95_high,over_rate_pct,over_rate_diff_vs_calm_pp,verdict,note
+QB passing yards,-10.7,-14.9,-6.6,37.4,-14.1,meets bar,
+QB completions,-7.6,-11.3,-3.9,40.7,-9.4,meets bar,
+QB pass attempts,-4.4,-7.9,-1.0,41.4,-7.3,below 5%,
+QB passing TDs,-7.9,-17.8,2.0,42.1,-3.3,CI includes 0,
+QB rushing yards,-0.3,,,,,none,CI reported as wide; over rate about flat
+QB rushing carries,-2.1,,,,,none,CI reported as wide; over rate about flat
+RB rush yards,-2.2,,,,,none,CI includes 0; over rate about flat
+RB rush carries,1.9,,,,,none,CI includes 0; over rate about flat
+RB receptions,-4.3,,,38.1,,none,CI includes 0
+RB receiving yards,1.1,,,36.1,,none,CI includes 0
+WR/TE receptions,-5.0,-8.1,-1.8,40.1,-2.4,borderline,rounds to exactly 5.0
+WR/TE receiving yards,-9.7,-13.7,-5.6,36.5,-4.5,meets bar,
+K FG made,-6.6,-14.2,1.0,40.9,-4.9,CI includes 0,
+K kicking points,-7.8,-12.6,-3.0,42.1,-5.5,meets bar,

@@ -1,0 +1,12 @@
+bucket,games,per_week
+Indoor,882,4.22
+Calm 0-9 mph,1399,6.69
+Breezy 10-14 mph,456,2.18
+Windy 15-19 mph,184,0.88
+Very windy 20+ mph,52,0.25
+Windy 15+ mph combined,236,1.13
+Temp <=25F,55,0.26
+Temp 26-40F,291,1.39
+Temp 41-79F,1480,7.08
+Temp 80+F,265,1.27
+Wind 15+ and mid-scoring teams,45,0.22

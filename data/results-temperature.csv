@@ -1,0 +1,28 @@
+market,temp_bucket_f,games,delta_pct,ci95_low,ci95_high,meets_numeric_bar,note
+QB passing yards,26-40,291,-3.4,-7.2,0.4,no,
+QB passing yards,<=25,55,-8.6,-16.6,-0.5,no,fails n>=150
+QB passing yards,80+,265,1.5,-2.4,5.4,no,
+QB completions,26-40,291,-4.1,-7.4,-0.7,no,
+QB completions,<=25,55,-8.4,-14.3,-2.6,no,fails n>=150
+QB completions,80+,265,0.9,,,no,
+QB passing TDs,26-40,291,4.7,-4.6,13.9,no,
+QB passing TDs,<=25,55,-20.9,-35.6,-6.2,no,fails n>=150
+QB passing TDs,80+,265,9.6,0.3,18.9,yes (treated as noise),CI touches zero; no supporting move in yards or attempts
+RB rush yards,26-40,291,7.3,2.0,12.5,yes,likely game script rather than weather
+RB rush yards,<=25,55,7.4,-3.6,18.4,no,
+RB rush yards,80+,265,-1.5,,,no,
+RB carries,26-40,291,5.8,2.3,9.4,yes,likely game script rather than weather
+RB carries,<=25,55,5.3,-1.2,11.8,no,
+RB carries,80+,265,-2.0,,,no,
+WR/TE receptions,26-40,291,-0.5,,,no,
+WR/TE receptions,<=25,55,-8.5,-14.4,-2.7,no,fails n>=150
+WR/TE receptions,80+,265,-0.5,,,no,
+WR/TE receiving yards,26-40,291,-1.8,-5.5,2.0,no,
+WR/TE receiving yards,<=25,55,-10.6,-17.8,-3.4,no,fails n>=150
+WR/TE receiving yards,80+,265,1.1,,,no,
+K FG made,26-40,291,-13.1,-20.1,-6.1,yes,
+K FG made,<=25,55,-7.2,-22.6,8.2,no,
+K FG made,80+,265,-1.5,,,no,
+K kicking points,26-40,291,-8.7,-13.1,-4.4,yes,
+K kicking points,<=25,55,-9.5,-19.5,0.5,no,
+K kicking points,80+,265,1.9,,,no,
