@@ -1,0 +1,90 @@
+---
+title: NFL Wind and Temperature Effects on Player Production, 2014-2025
+author: Harrison Spielman (SmartProp.net)
+date: December 3, 2026
+description: Results tables from a 12-season (2014-2025) backtest of how recorded game-time wind and temperature moved NFL quarterback, receiver, running back and kicker production relative to each player's own season norm. The data show a large, clearly separated effect for some stats and no detectable effect for others, which makes them useful for teaching confidence intervals and multiple comparisons.
+categories:
+  - Comparing groups
+  - Confidence interval for a mean
+  - Difference in means hypothesis test
+  - Data visualization
+  - Multiple comparisons
+  - Clustered standard errors
+---
+
+## Motivation
+
+Bettors, announcers and fans say wind hurts passing. How large is the effect, which stats does it touch, and how much of it survives a basic sanity check? Using nflverse schedule and player-week data for 3,151 regular-season games ([article](https://opensourcefootball.com/posts/2026-12-02-nfl-wind-and-player-production/), "The data"), each player-game is compared with that player's own season mean for the same stat, leaving the measured game out. Games are then grouped by recorded wind (calm 0-9 mph, breezy 10-14, windy 15-19, very windy 20+, and a combined 15+) and by temperature, and each wind or temperature bucket is compared with a reference bucket using 95% intervals clustered by game. In 15+ mph wind (236 games) against calm outdoor games (1,399 games), quarterback passing yards ran about 10.7% below season norm (95% interval -14.9 to -6.6), WR/TE receiving yards about 9.7% below (-13.7 to -5.6) and kicker kicking points about 7.8% below (-12.6 to -3.0), while running back rushing yards showed no clear change (-2.2%, interval -7.7 to 3.2) ([article](https://opensourcefootball.com/posts/2026-12-02-nfl-wind-and-player-production/), Table 2). The article also lists results that did not hold up, which gives students a worked example of why a result with an interval that just touches zero, or that appears in one bucket only, should not be over-read. This is a study of past games, not a forecast or advice for any player.
+
+## Data
+
+There are four small files of results tables. Row counts below were counted from the CSV files in the [source repository](https://github.com/smartprophq/nfl-wind-props-backtest).
+
+**1. `results-wind15.csv` (14 rows).** One row is one stat market (for example "QB passing yards") for games with wind 15+ mph versus calm (0-9 mph) outdoor games.
+
+| Variable | Description |
+|----|-------------|
+| `market` | Stat and position group, for example "QB passing yards", "WR/TE receptions", "K kicking points" |
+| `delta_pct` | Wind bucket minus calm bucket, in percent, of the average of (stat minus the player's leave-one-out season mean) divided by that mean ([repository README](https://github.com/smartprophq/nfl-wind-props-backtest), "Method") |
+| `ci95_low`, `ci95_high` | 95% interval for `delta_pct`, standard errors clustered by game (normal approximation), in percent |
+| `over_rate_pct` | Percent of player-games above a proxy line of floor(baseline) + 0.5. A proxy built from the player's own season norm, not a sportsbook line |
+| `over_rate_diff_vs_calm_pp` | `over_rate_pct` minus the same share in calm games, in percentage points |
+| `verdict` | Plain label from the author's reporting bar: at least 5% in size, interval excludes 0, at least 150 games ("meets bar", "below 5%", "CI includes 0", and so on) |
+| `note` | Free-text comment, mostly empty |
+
+: [results-wind15.csv](../data/results-wind15.csv)
+
+**2. `results-wind15-19.csv` (10 rows).** Same layout, wind 15-19 mph versus calm.
+
+| Variable | Description |
+|----|-------------|
+| `market` | Stat and position group, for example "QB passing yards", "WR/TE receptions", "K kicking points" |
+| `delta_pct` | Wind bucket minus calm bucket, in percent, of the average of (stat minus the player's leave-one-out season mean) divided by that mean ([repository README](https://github.com/smartprophq/nfl-wind-props-backtest), "Method") |
+| `ci95_low`, `ci95_high` | 95% interval for `delta_pct`, standard errors clustered by game (normal approximation), in percent |
+| `over_rate_pct` | Percent of player-games above a proxy line of floor(baseline) + 0.5. A proxy built from the player's own season norm, not a sportsbook line |
+| `over_rate_diff_vs_calm_pp` | `over_rate_pct` minus the same share in calm games, in percentage points |
+| `verdict` | Plain label from the author's reporting bar: at least 5% in size, interval excludes 0, at least 150 games ("meets bar", "below 5%", "CI includes 0", and so on) |
+| `note` | Free-text comment, mostly empty |
+
+: [results-wind15-19.csv](../data/results-wind15-19.csv)
+
+**3. `results-temperature.csv` (27 rows).** One row is one stat market in one temperature bucket versus outdoor 41-79 F games (9 markets x 3 buckets).
+
+| Variable | Description |
+|----|-------------|
+| `market` | Stat and position group, for example "QB passing yards", "WR/TE receptions", "K kicking points" |
+| `temp_bucket_f` | Outdoor temperature bucket in degrees F: "<=25", "26-40", "80+" (reference bucket is 41-79) |
+| `games` | Games in that temperature bucket |
+| `delta_pct`, `ci95_low`, `ci95_high` | Same as in the wind files, in percent, versus the 41-79 F reference |
+| `meets_numeric_bar` | "yes" / "no" against the same reporting bar, with a note when a "yes" is treated as noise |
+| `note` | Free-text comment |
+
+: [results-temperature.csv](../data/results-temperature.csv)
+
+**4. `games-per-bucket.csv` (11 rows).** One row is one weather bucket and how many regular-season games fall in it.
+
+| Variable | Description |
+|----|-------------|
+| `bucket` | Weather bucket label, for example "Calm 0-9 mph", "Windy 15+ mph combined", "Wind 15+ and mid-scoring teams" |
+| `games` | Regular-season games 2014-2025 in the bucket |
+| `per_week` | `games` divided by 209 regular-season weeks |
+
+: [games-per-bucket.csv](../data/games-per-bucket.csv)
+
+**Missing values:** some rows leave `ci95_low`, `ci95_high` or the over-rate columns blank because the original published table did not report them (for example the QB rushing rows in `results-wind15.csv`). Blank means "not reported", not zero. Running `backtest.py` writes full-precision versions of every cell with extra count columns ([repository README](https://github.com/smartprophq/nfl-wind-props-backtest), "Code").
+
+## Questions
+
+1. Why does a leave-one-out season baseline reduce the problem of strong and weak offenses playing in different weather?
+2. Compute and interpret a 95% interval for a difference in mean percent effects. Which stats have intervals that exclude zero at 15+ mph?
+3. The article runs 126 stat-by-bucket comparisons ([article](https://opensourcefootball.com/posts/2026-12-02-nfl-wind-and-player-production/), "What did not hold up"). How many false positives would you expect at the 5% level, and which results look like that?
+4. Players in the same game are correlated. What does clustering the standard errors by game change?
+5. Rebuild the tables with `backtest.py` from the current public nflverse files and compare them with the published CSVs. Which values moved, and why can a revision to the source data move a published result?
+
+## References
+
+- Data: nflverse `games.csv` (<https://github.com/nflverse/nfldata>) and `stats_player_week_{season}.csv` from the `stats_player` release (<https://github.com/nflverse/nflverse-data/releases>), both CC BY 4.0; project home <https://nflverse.com/>. nflverse did not review or endorse this analysis ([repository README](https://github.com/smartprophq/nfl-wind-props-backtest), [article](https://opensourcefootball.com/posts/2026-12-02-nfl-wind-and-player-production/), "Data credit"). No DOI found for either source or for the repository.
+- Write-up with all code inline: [article](https://opensourcefootball.com/posts/2026-12-02-nfl-wind-and-player-production/) (Open Source Football, Dec 2, 2026; that site's text reuse license is CC BY-NC 4.0, per the article's "Reuse" section).
+- Code, CSVs, method: [smartprophq/nfl-wind-props-backtest](https://github.com/smartprophq/nfl-wind-props-backtest). Author's method page: <https://smartprop.net/methodology/> (author site).
+- License of what is submitted: CSVs and text CC BY 4.0, credit "Harrison Spielman, SmartProp.net"; code MIT ([LICENSE](https://github.com/smartprophq/nfl-wind-props-backtest/blob/main/LICENSE)).
+- Limits to state: wind and temperature are recorded game-time values, not forecasts; no precipitation, gusts or wind direction; no injury or quarterback-change adjustment ([article](https://opensourcefootball.com/posts/2026-12-02-nfl-wind-and-player-production/), "Limitations").
