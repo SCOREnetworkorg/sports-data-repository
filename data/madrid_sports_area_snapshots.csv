@@ -1,0 +1,604 @@
+snapshot_year,record_id,district_code,district,classification,recorded_status,listed_elements
+2025,10046114,12,USERA,Circuito deportivo elemental,OPERATIVO,7
+2025,10074612,15,CIUDAD LINEAL,Circuito deportivo elemental,OPERATIVO,5
+2025,10084729,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,6
+2025,10084778,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,5
+2025,10084910,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,21
+2025,3568711,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,5
+2025,3569210,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,9
+2025,3573005,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,12
+2025,3573016,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,11
+2025,3573208,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,3
+2025,3573331,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,5
+2025,3573333,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,4
+2025,3963526,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,15
+2025,10046787,16,HORTALEZA,Circuito deportivo elemental,OPERATIVO,10
+2025,10074650,15,CIUDAD LINEAL,Circuito deportivo elemental,OPERATIVO,9
+2025,10084759,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,7
+2025,10084814,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,6
+2025,3568708,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,11
+2025,3568959,04,SALAMANCA,Circuito deportivo elemental,OPERATIVO,6
+2025,3569421,06,TETUAN,Circuito deportivo elemental,OPERATIVO,9
+2025,3573015,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,11
+2025,3573050,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,13
+2025,3573330,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,10
+2025,3573332,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,7
+2025,3573350,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,11
+2025,451351,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,3
+2025,451442,10,LATINA,Circuito deportivo elemental,OPERATIVO,4
+2025,451531,10,LATINA,Circuito deportivo elemental,OPERATIVO,6
+2025,4792788,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,8
+2025,4792806,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,7
+2025,4986445,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,11
+2025,4988362,05,CHAMARTIN,Circuito deportivo elemental,OPERATIVO,4
+2025,5107830,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,11
+2025,5197210,07,CHAMBERI,Circuito deportivo elemental,OPERATIVO,5
+2025,52108,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,36
+2025,52110,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,16
+2025,52121,12,USERA,Circuito deportivo elemental,OPERATIVO,16
+2025,52123,12,USERA,Circuito deportivo elemental,OPERATIVO,6
+2025,52131,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,11
+2025,52138,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,9
+2025,451353,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,13
+2025,451521,10,LATINA,Circuito deportivo elemental,OPERATIVO,11
+2025,451542,10,LATINA,Circuito deportivo elemental,OPERATIVO,10
+2025,4792795,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,8
+2025,4792812,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,8
+2025,4988302,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,9
+2025,5056315,12,USERA,Circuito deportivo elemental,OPERATIVO,12
+2025,5195385,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,8
+2025,5209117,10,LATINA,Circuito deportivo elemental,OPERATIVO,3
+2025,52109,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,26
+2025,52111,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,7
+2025,52122,12,USERA,Circuito deportivo elemental,OPERATIVO,15
+2025,52130,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,11
+2025,52132,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,13
+2025,10062989,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,5
+2025,10063871,20,SAN BLAS-CANILLEJAS,Circuito deportivo elemental,OPERATIVO,3
+2025,3573466,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,9
+2025,3971913,12,USERA,Circuito deportivo elemental,OPERATIVO,8
+2025,4795141,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,6
+2025,52042,02,ARGANZUELA,Circuito deportivo elemental,OPERATIVO,12
+2025,5218552,06,TETUAN,Circuito deportivo elemental,OPERATIVO,4
+2025,5219935,16,HORTALEZA,Circuito deportivo elemental,OPERATIVO,4
+2025,52211,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,11
+2025,52213,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,3
+2025,52215,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,10
+2025,5653806,20,SAN BLAS-CANILLEJAS,Circuito deportivo elemental,OPERATIVO,10
+2025,5653881,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,1
+2025,10062984,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,4
+2025,10063026,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,13
+2025,10115798,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,15
+2025,3740686,05,CHAMARTIN,Circuito deportivo elemental,OPERATIVO,5
+2025,4794560,06,TETUAN,Circuito deportivo elemental,OPERATIVO,9
+2025,4990656,04,SALAMANCA,Circuito deportivo elemental,OPERATIVO,15
+2025,52070,06,TETUAN,Circuito deportivo elemental,OPERATIVO,19
+2025,5219515,07,CHAMBERI,Circuito deportivo elemental,OPERATIVO,4
+2025,5220798,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,8
+2025,52212,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,4
+2025,52214,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,5
+2025,5261893,05,CHAMARTIN,Circuito deportivo elemental,OPERATIVO,13
+2025,5653825,04,SALAMANCA,Circuito deportivo elemental,OPERATIVO,0
+2025,5653890,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,1
+2025,5653899,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,2
+2025,5653903,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,0
+2025,5653907,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,0
+2025,5653914,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,0
+2025,5653933,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,0
+2025,5653950,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,0
+2025,5653963,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,1
+2025,5653967,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,0
+2025,5653984,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,0
+2025,5654006,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,0
+2025,5654014,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,0
+2025,5654018,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,0
+2025,5654037,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,0
+2025,5654051,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,0
+2025,5654055,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,0
+2025,5654059,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,1
+2025,5800211,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,6
+2025,5653896,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,0
+2025,5653901,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,0
+2025,5653905,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,0
+2025,5653909,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,0
+2025,5653924,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,1
+2025,5653942,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,0
+2025,5653960,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,0
+2025,5653965,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,0
+2025,5653971,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,0
+2025,5653995,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,0
+2025,5654012,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,0
+2025,5654016,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,0
+2025,5654025,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,0
+2025,5654045,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,0
+2025,5654053,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,0
+2025,5654057,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,0
+2025,5799343,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,7
+2025,7021646,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,9
+2025,7162545,01,CENTRO,Circuito deportivo elemental,OPERATIVO,5
+2025,5213822,21,BARAJAS,Área Infantil,OPERATIVO,19
+2025,52139,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,11
+2025,5214427,21,BARAJAS,Circuito deportivo elemental,OPERATIVO,12
+2025,5214429,21,BARAJAS,Circuito deportivo elemental,OPERATIVO,9
+2025,5214432,21,BARAJAS,Circuito deportivo elemental,OPERATIVO,7
+2025,5224222,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,6
+2025,6905562,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,7
+2025,7125254,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,3
+2025,7126156,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,4
+2025,7127774,06,TETUAN,Circuito deportivo elemental,OPERATIVO,5
+2025,7144128,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,14
+2025,7144369,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,9
+2025,7362864,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,10
+2025,5213823,21,BARAJAS,Área Infantil,OPERATIVO,14
+2025,52141,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,1
+2025,5214428,21,BARAJAS,Circuito deportivo elemental,OPERATIVO,8
+2025,5214431,21,BARAJAS,Circuito deportivo elemental,OPERATIVO,7
+2025,5214433,21,BARAJAS,Circuito deportivo elemental,OPERATIVO,11
+2025,5237106,16,HORTALEZA,Circuito deportivo elemental,OPERATIVO,14
+2025,7107703,10,LATINA,Circuito deportivo elemental,OPERATIVO,3
+2025,7126154,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,4
+2025,7126508,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,7
+2025,7143517,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,8
+2025,7144275,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,9
+2025,7356676,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,3
+2025,7761231,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,7
+2025,7837848,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,7
+2025,7853205,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,7
+2025,7887312,05,CHAMARTIN,Circuito deportivo elemental,OPERATIVO,14
+2025,7902152,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,10
+2025,7903120,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,8
+2025,7927289,12,USERA,Circuito deportivo elemental,OPERATIVO,14
+2025,7928004,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,15
+2025,7928031,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,22
+2025,7928069,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,18
+2025,7930170,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,3
+2025,8775331,02,ARGANZUELA,Circuito deportivo elemental,OPERATIVO,13
+2025,8781256,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,11
+2025,8799531,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,8
+2025,8799540,16,HORTALEZA,Circuito deportivo elemental,OPERATIVO,6
+2025,8799547,20,SAN BLAS-CANILLEJAS,Circuito deportivo elemental,OPERATIVO,8
+2025,7835585,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,7
+2025,7838836,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,7
+2025,7886327,04,SALAMANCA,Circuito deportivo elemental,OPERATIVO,10
+2025,7889423,02,ARGANZUELA,Circuito deportivo elemental,OPERATIVO,14
+2025,7902175,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,9
+2025,7908163,07,CHAMBERI,Circuito deportivo elemental,OPERATIVO,13
+2025,7927322,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,15
+2025,7928019,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,15
+2025,7928053,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,17
+2025,7928425,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,16
+2025,7943813,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,22
+2025,8776080,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,7
+2025,8785833,15,CIUDAD LINEAL,Circuito deportivo elemental,OPERATIVO,9
+2025,8799532,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,8
+2025,8799550,12,USERA,Circuito deportivo elemental,OPERATIVO,15
+2025,8799552,15,CIUDAD LINEAL,Circuito deportivo elemental,OPERATIVO,15
+2025,8799554,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,16
+2025,8799601,21,BARAJAS,Circuito deportivo elemental,OPERATIVO,14
+2025,8799607,12,USERA,Circuito deportivo elemental,OPERATIVO,10
+2025,8799633,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,6
+2025,8799648,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,11
+2025,8891609,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,11
+2025,8907324,10,LATINA,Circuito deportivo elemental,OPERATIVO,10
+2025,8909085,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,8
+2025,8909095,21,BARAJAS,Circuito deportivo elemental,OPERATIVO,6
+2025,8914014,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,2
+2025,8914016,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,2
+2025,8799543,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,8
+2025,8799549,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,15
+2025,8799551,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,14
+2025,8799553,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,11
+2025,8799600,20,SAN BLAS-CANILLEJAS,Circuito deportivo elemental,OPERATIVO,15
+2025,8799606,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,6
+2025,8799632,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,8
+2025,8799638,16,HORTALEZA,Circuito deportivo elemental,OPERATIVO,12
+2025,8891581,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,11
+2025,8907322,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,6
+2025,8909081,10,LATINA,Circuito deportivo elemental,OPERATIVO,8
+2025,8909088,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,7
+2025,8914013,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,5
+2025,8914015,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,2
+2025,9046339,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,15
+2025,9046351,12,USERA,Circuito deportivo elemental,OPERATIVO,8
+2025,7162223,01,CENTRO,Circuito deportivo elemental,OPERATIVO,6
+2025,7247845,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,10
+2025,7248182,12,USERA,Circuito deportivo elemental,OPERATIVO,15
+2025,7802438,12,USERA,Circuito deportivo elemental,OPERATIVO,7
+2025,7802522,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,7
+2025,7840405,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,7
+2025,7841427,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,7
+2025,7861611,12,USERA,Circuito deportivo elemental,OPERATIVO,11
+2025,7872643,03,RETIRO,Circuito deportivo elemental,OPERATIVO,14
+2025,8799941,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,11
+2025,8799950,20,SAN BLAS-CANILLEJAS,Circuito deportivo elemental,OPERATIVO,11
+2025,9187536,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,6
+2025,8927357,16,HORTALEZA,Circuito deportivo elemental,OPERATIVO,6
+2025,9046350,12,USERA,Circuito deportivo elemental,OPERATIVO,8
+2025,7248141,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,7
+2025,7764194,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,7
+2025,7802464,12,USERA,Circuito deportivo elemental,OPERATIVO,7
+2025,7839105,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,7
+2025,7840483,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,7
+2025,7861595,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,11
+2025,7862436,10,LATINA,Circuito deportivo elemental,OPERATIVO,9
+2025,7896349,10,LATINA,Circuito deportivo elemental,OPERATIVO,7
+2025,8799942,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,9
+2025,9187084,10,LATINA,Circuito deportivo elemental,OPERATIVO,9
+2025,9187543,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,4
+2025,9261936,02,ARGANZUELA,Circuito deportivo elemental,OPERATIVO,10
+2025,9292077,02,ARGANZUELA,Circuito deportivo elemental,OPERATIVO,7
+2025,9259976,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,7
+2025,9263613,01,CENTRO,Circuito deportivo elemental,OPERATIVO,18
+2025,9046724,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,12
+2025,9049652,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,14
+2025,9049654,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,14
+2025,9160067,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,8
+2025,9179375,10,LATINA,Circuito deportivo elemental,OPERATIVO,12
+2025,9181989,06,TETUAN,Circuito deportivo elemental,OPERATIVO,12
+2025,9237040,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,9
+2025,9243145,12,USERA,Circuito deportivo elemental,OPERATIVO,10
+2025,9271963,10,LATINA,Circuito deportivo elemental,OPERATIVO,8
+2025,9391954,12,USERA,Circuito deportivo elemental,OPERATIVO,8
+2025,9397047,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,10
+2025,9403201,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,6
+2025,9294001,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,10
+2025,9295425,12,USERA,Circuito deportivo elemental,OPERATIVO,9
+2025,9046352,12,USERA,Circuito deportivo elemental,OPERATIVO,8
+2025,9049643,02,ARGANZUELA,Circuito deportivo elemental,OPERATIVO,7
+2025,9049653,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,14
+2025,9049658,16,HORTALEZA,Circuito deportivo elemental,OPERATIVO,13
+2025,9177985,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,12
+2025,9180738,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,8
+2025,9235167,06,TETUAN,Circuito deportivo elemental,OPERATIVO,11
+2025,9237483,12,USERA,Circuito deportivo elemental,OPERATIVO,9
+2025,9269361,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,7
+2025,9277882,15,CIUDAD LINEAL,Circuito deportivo elemental,OPERATIVO,19
+2025,9396658,15,CIUDAD LINEAL,Circuito deportivo elemental,OPERATIVO,5
+2025,9397076,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,12
+2025,9438309,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,10
+2025,9492616,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,5
+2025,9293991,10,LATINA,Circuito deportivo elemental,OPERATIVO,5
+2025,9294501,12,USERA,Circuito deportivo elemental,OPERATIVO,9
+2025,9503906,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,6
+2025,9536978,12,USERA,Circuito deportivo elemental,OPERATIVO,6
+2025,9536980,12,USERA,Circuito deportivo elemental,OPERATIVO,9
+2025,9599942,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,8
+2025,9600060,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,6
+2025,9492997,05,CHAMARTIN,Circuito deportivo elemental,OPERATIVO,15
+2025,9591308,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,6
+2025,9592149,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,8
+2025,9646119,12,USERA,Circuito deportivo elemental,OPERATIVO,8
+2025,9403205,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,7
+2025,9438374,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,12
+2025,9536964,12,USERA,Circuito deportivo elemental,OPERATIVO,7
+2025,9536979,12,USERA,Circuito deportivo elemental,OPERATIVO,11
+2025,9536981,12,USERA,Circuito deportivo elemental,OPERATIVO,11
+2025,9599976,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,7
+2025,9652651,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,5
+2025,9492866,05,CHAMARTIN,Circuito deportivo elemental,OPERATIVO,3
+2025,9494172,06,TETUAN,Circuito deportivo elemental,OPERATIVO,6
+2025,9591399,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,6
+2025,9646098,16,HORTALEZA,Circuito deportivo elemental,OPERATIVO,12
+2025,9646124,12,USERA,Circuito deportivo elemental,OPERATIVO,8
+2025,9836973,10,LATINA,Circuito deportivo elemental,OPERATIVO,8
+2025,9868458,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,5
+2025,9876708,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,1
+2025,9876720,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,2
+2025,9945244,01,CENTRO,Circuito deportivo elemental,OPERATIVO,6
+2025,9946499,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,9
+2025,9743643,12,USERA,Circuito deportivo elemental,OPERATIVO,9
+2025,9837309,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,6
+2025,9868464,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,5
+2025,9876719,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,1
+2025,9876722,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,0
+2025,9946212,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,6
+2025,9989623,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,3
+2026,10115798,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,15
+2026,10128782,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,6
+2026,10046787,16,HORTALEZA,Circuito deportivo elemental,OPERATIVO,10
+2026,10162423,16,HORTALEZA,Circuito deportivo elemental,OPERATIVO,2
+2026,10162424,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,2
+2026,10162425,16,HORTALEZA,Circuito deportivo elemental,OPERATIVO,2
+2026,10162426,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,0
+2026,10162427,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,0
+2026,10162428,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,0
+2026,10162429,16,HORTALEZA,Circuito deportivo elemental,OPERATIVO,2
+2026,10162430,16,HORTALEZA,Circuito deportivo elemental,OPERATIVO,1
+2026,10162431,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,0
+2026,10162432,16,HORTALEZA,Circuito deportivo elemental,OPERATIVO,2
+2026,10162433,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,0
+2026,10162434,16,HORTALEZA,Circuito deportivo elemental,OPERATIVO,8
+2026,10162435,16,HORTALEZA,Circuito deportivo elemental,OPERATIVO,0
+2026,10162671,16,HORTALEZA,Circuito deportivo elemental,OPERATIVO,2
+2026,10162672,16,HORTALEZA,Circuito deportivo elemental,OPERATIVO,6
+2026,10046114,12,USERA,Circuito deportivo elemental,OPERATIVO,7
+2026,10127953,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,7
+2026,10127788,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,8
+2026,10128600,06,TETUAN,Circuito deportivo elemental,OPERATIVO,10
+2026,10128601,06,TETUAN,Circuito deportivo elemental,OPERATIVO,8
+2026,10128664,12,USERA,Circuito deportivo elemental,OPERATIVO,7
+2026,10128704,10,LATINA,Circuito deportivo elemental,OPERATIVO,11
+2026,10128706,12,USERA,Circuito deportivo elemental,OPERATIVO,5
+2026,10128708,15,CIUDAD LINEAL,Circuito deportivo elemental,OPERATIVO,5
+2026,10128711,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,5
+2026,10128963,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,11
+2026,10128966,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,11
+2026,10084910,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,21
+2026,10084814,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,6
+2026,10084778,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,5
+2026,10084759,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,7
+2026,10084729,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,6
+2026,10074650,15,CIUDAD LINEAL,Circuito deportivo elemental,OPERATIVO,9
+2026,10074612,15,CIUDAD LINEAL,Circuito deportivo elemental,OPERATIVO,5
+2026,10063871,20,SAN BLAS-CANILLEJAS,Circuito deportivo elemental,OPERATIVO,3
+2026,10063026,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,13
+2026,10062989,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,5
+2026,10062984,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,4
+2026,10155808,10,LATINA,Circuito deportivo elemental,OPERATIVO,5
+2026,10155874,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,7
+2026,10170053,15,CIUDAD LINEAL,Circuito deportivo elemental,OPERATIVO,4
+2026,10172961,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,6
+2026,10220836,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,4
+2026,10226302,10,LATINA,Circuito deportivo elemental,OPERATIVO,7
+2026,10240021,20,SAN BLAS-CANILLEJAS,Circuito deportivo elemental,OPERATIVO,6
+2026,10240101,20,SAN BLAS-CANILLEJAS,Circuito deportivo elemental,OPERATIVO,8
+2026,10244981,07,CHAMBERI,Circuito deportivo elemental,OPERATIVO,4
+2026,10258776,20,SAN BLAS-CANILLEJAS,Circuito deportivo elemental,OPERATIVO,5
+2026,10188619,12,USERA,Circuito deportivo elemental,OPERATIVO,8
+2026,3740686,05,CHAMARTIN,Circuito deportivo elemental,OPERATIVO,5
+2026,3568708,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,11
+2026,3568711,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,5
+2026,3568959,04,SALAMANCA,Circuito deportivo elemental,OPERATIVO,6
+2026,3569210,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,9
+2026,3569421,06,TETUAN,Circuito deportivo elemental,OPERATIVO,9
+2026,3573005,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,12
+2026,3573015,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,11
+2026,3573016,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,11
+2026,3573050,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,13
+2026,3573208,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,3
+2026,3573330,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,10
+2026,3573331,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,5
+2026,3573332,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,7
+2026,3573333,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,4
+2026,3573350,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,10
+2026,3573466,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,9
+2026,451351,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,3
+2026,451353,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,13
+2026,451442,10,LATINA,Circuito deportivo elemental,OPERATIVO,4
+2026,4795141,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,6
+2026,451521,10,LATINA,Circuito deportivo elemental,OPERATIVO,11
+2026,451531,10,LATINA,Circuito deportivo elemental,OPERATIVO,6
+2026,451542,10,LATINA,Circuito deportivo elemental,OPERATIVO,10
+2026,3963526,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,15
+2026,3971913,12,USERA,Circuito deportivo elemental,OPERATIVO,8
+2026,4792788,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,8
+2026,4792795,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,8
+2026,4792806,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,7
+2026,4792812,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,8
+2026,4794560,06,TETUAN,Circuito deportivo elemental,OPERATIVO,9
+2026,4986445,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,11
+2026,4988302,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,9
+2026,4988362,05,CHAMARTIN,Circuito deportivo elemental,OPERATIVO,4
+2026,4990656,04,SALAMANCA,Circuito deportivo elemental,OPERATIVO,15
+2026,52042,02,ARGANZUELA,Circuito deportivo elemental,OPERATIVO,12
+2026,5197210,07,CHAMBERI,Circuito deportivo elemental,OPERATIVO,5
+2026,52070,06,TETUAN,Circuito deportivo elemental,OPERATIVO,19
+2026,5195385,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,8
+2026,5175231,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,7
+2026,5107830,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,11
+2026,5056315,12,USERA,Circuito deportivo elemental,OPERATIVO,12
+2026,5213822,21,BARAJAS,Área Infantil,OPERATIVO,19
+2026,5213823,21,BARAJAS,Área Infantil,OPERATIVO,14
+2026,52139,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,11
+2026,52141,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,1
+2026,5209117,10,LATINA,Circuito deportivo elemental,OPERATIVO,3
+2026,52108,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,9
+2026,52109,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,25
+2026,52110,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,16
+2026,52111,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,7
+2026,52121,12,USERA,Circuito deportivo elemental,OPERATIVO,16
+2026,52122,12,USERA,Circuito deportivo elemental,OPERATIVO,15
+2026,52123,12,USERA,Circuito deportivo elemental,OPERATIVO,6
+2026,52130,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,11
+2026,52131,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,11
+2026,52132,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,13
+2026,52138,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,9
+2026,5214427,21,BARAJAS,Circuito deportivo elemental,OPERATIVO,12
+2026,5214428,21,BARAJAS,Circuito deportivo elemental,OPERATIVO,8
+2026,5214429,21,BARAJAS,Circuito deportivo elemental,OPERATIVO,9
+2026,5214431,21,BARAJAS,Circuito deportivo elemental,OPERATIVO,7
+2026,5214432,21,BARAJAS,Circuito deportivo elemental,OPERATIVO,7
+2026,5214433,21,BARAJAS,Circuito deportivo elemental,OPERATIVO,11
+2026,5218552,06,TETUAN,Circuito deportivo elemental,OPERATIVO,4
+2026,5219515,07,CHAMBERI,Circuito deportivo elemental,OPERATIVO,4
+2026,5219935,16,HORTALEZA,Circuito deportivo elemental,OPERATIVO,4
+2026,52211,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,11
+2026,52212,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,4
+2026,52213,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,3
+2026,52214,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,5
+2026,5220798,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,8
+2026,5237102,16,HORTALEZA,Circuito deportivo elemental,OPERATIVO,6
+2026,5237103,16,HORTALEZA,Circuito deportivo elemental,OPERATIVO,13
+2026,5237104,16,HORTALEZA,Circuito deportivo elemental,OPERATIVO,11
+2026,5237105,16,HORTALEZA,Circuito deportivo elemental,OPERATIVO,24
+2026,5237106,16,HORTALEZA,Circuito deportivo elemental,OPERATIVO,18
+2026,5237107,16,HORTALEZA,Circuito deportivo elemental,OPERATIVO,13
+2026,5224222,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,6
+2026,5237101,16,HORTALEZA,Circuito deportivo elemental,OPERATIVO,3
+2026,5241163,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,5
+2026,5241164,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,5
+2026,5241165,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,18
+2026,5241166,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,10
+2026,5653806,20,SAN BLAS-CANILLEJAS,Circuito deportivo elemental,OPERATIVO,10
+2026,5653825,04,SALAMANCA,Circuito deportivo elemental,OPERATIVO,0
+2026,5261893,05,CHAMARTIN,Circuito deportivo elemental,OPERATIVO,13
+2026,7126508,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,7
+2026,6819637,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,7
+2026,6819638,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,21
+2026,6819639,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,7
+2026,6819640,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,8
+2026,6905562,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,7
+2026,7021646,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,9
+2026,5799343,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,7
+2026,5800211,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,6
+2026,7125254,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,3
+2026,7126154,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,4
+2026,7126156,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,4
+2026,7127774,06,TETUAN,Circuito deportivo elemental,OPERATIVO,5
+2026,7107703,10,LATINA,Circuito deportivo elemental,OPERATIVO,3
+2026,7840483,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,7
+2026,7144128,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,14
+2026,7144275,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,9
+2026,7144369,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,9
+2026,7162223,01,CENTRO,Circuito deportivo elemental,OPERATIVO,6
+2026,7162545,01,CENTRO,Circuito deportivo elemental,OPERATIVO,5
+2026,7143517,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,8
+2026,7835585,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,7
+2026,7837848,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,7
+2026,7247845,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,10
+2026,7248141,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,7
+2026,7248182,12,USERA,Circuito deportivo elemental,OPERATIVO,15
+2026,7838836,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,7
+2026,7839105,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,7
+2026,7356676,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,3
+2026,7362864,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,10
+2026,7840405,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,7
+2026,7841427,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,7
+2026,7853205,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,7
+2026,7861595,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,11
+2026,7861611,12,USERA,Circuito deportivo elemental,OPERATIVO,11
+2026,7862436,10,LATINA,Circuito deportivo elemental,OPERATIVO,9
+2026,7761231,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,7
+2026,7764194,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,7
+2026,7872643,03,RETIRO,Circuito deportivo elemental,OPERATIVO,14
+2026,7802438,12,USERA,Circuito deportivo elemental,OPERATIVO,7
+2026,7802464,12,USERA,Circuito deportivo elemental,OPERATIVO,7
+2026,7802522,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,7
+2026,7902152,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,10
+2026,7902175,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,9
+2026,7903120,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,8
+2026,7908163,07,CHAMBERI,Circuito deportivo elemental,OPERATIVO,13
+2026,7886327,04,SALAMANCA,Circuito deportivo elemental,OPERATIVO,10
+2026,7887312,05,CHAMARTIN,Circuito deportivo elemental,OPERATIVO,14
+2026,7889423,02,ARGANZUELA,Circuito deportivo elemental,OPERATIVO,14
+2026,8799606,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,6
+2026,8799607,12,USERA,Circuito deportivo elemental,OPERATIVO,10
+2026,8799632,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,8
+2026,8799633,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,6
+2026,8799638,16,HORTALEZA,Circuito deportivo elemental,OPERATIVO,12
+2026,8799648,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,11
+2026,7896349,10,LATINA,Circuito deportivo elemental,OPERATIVO,7
+2026,7927289,12,USERA,Circuito deportivo elemental,OPERATIVO,14
+2026,7927322,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,15
+2026,7928004,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,15
+2026,7928019,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,15
+2026,7928031,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,22
+2026,7928053,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,17
+2026,7928069,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,18
+2026,7928425,19,VICALVARO,Circuito deportivo elemental,OPERATIVO,16
+2026,7943813,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,22
+2026,8775331,02,ARGANZUELA,Circuito deportivo elemental,OPERATIVO,13
+2026,8776080,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,7
+2026,8781256,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,11
+2026,8799547,20,SAN BLAS-CANILLEJAS,Circuito deportivo elemental,OPERATIVO,8
+2026,8799549,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,15
+2026,8799550,12,USERA,Circuito deportivo elemental,OPERATIVO,15
+2026,8799551,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,14
+2026,8799552,15,CIUDAD LINEAL,Circuito deportivo elemental,OPERATIVO,15
+2026,8799553,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,11
+2026,8799554,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,16
+2026,8799600,20,SAN BLAS-CANILLEJAS,Circuito deportivo elemental,OPERATIVO,15
+2026,8785833,15,CIUDAD LINEAL,Circuito deportivo elemental,OPERATIVO,9
+2026,8799601,21,BARAJAS,Circuito deportivo elemental,OPERATIVO,14
+2026,8799531,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,8
+2026,8799532,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,8
+2026,8799540,16,HORTALEZA,Circuito deportivo elemental,OPERATIVO,6
+2026,8799543,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,8
+2026,7930170,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,3
+2026,8799941,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,11
+2026,8799942,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,9
+2026,8799950,20,SAN BLAS-CANILLEJAS,Circuito deportivo elemental,OPERATIVO,11
+2026,9046339,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,15
+2026,9046350,12,USERA,Circuito deportivo elemental,OPERATIVO,8
+2026,9046351,12,USERA,Circuito deportivo elemental,OPERATIVO,8
+2026,9046352,12,USERA,Circuito deportivo elemental,OPERATIVO,8
+2026,8927357,16,HORTALEZA,Circuito deportivo elemental,OPERATIVO,6
+2026,8938123,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,8
+2026,9049652,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,14
+2026,9049653,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,14
+2026,9049654,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,14
+2026,9049658,16,HORTALEZA,Circuito deportivo elemental,OPERATIVO,13
+2026,8891581,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,11
+2026,8891609,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,11
+2026,8907322,09,MONCLOA-ARAVACA,Circuito deportivo elemental,OPERATIVO,6
+2026,8907324,10,LATINA,Circuito deportivo elemental,OPERATIVO,10
+2026,8909081,10,LATINA,Circuito deportivo elemental,OPERATIVO,8
+2026,8909085,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,8
+2026,8909088,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,7
+2026,8909095,21,BARAJAS,Circuito deportivo elemental,OPERATIVO,6
+2026,8914013,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,5
+2026,8914014,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,2
+2026,8914015,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,2
+2026,9046724,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,12
+2026,8914016,14,MORATALAZ,Circuito deportivo elemental,OPERATIVO,2
+2026,9049643,02,ARGANZUELA,Circuito deportivo elemental,OPERATIVO,7
+2026,9271963,10,LATINA,Circuito deportivo elemental,OPERATIVO,8
+2026,9177985,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,12
+2026,9292077,02,ARGANZUELA,Circuito deportivo elemental,OPERATIVO,7
+2026,9179375,10,LATINA,Circuito deportivo elemental,OPERATIVO,12
+2026,9180738,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,8
+2026,9181989,06,TETUAN,Circuito deportivo elemental,OPERATIVO,12
+2026,9187536,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,6
+2026,9187543,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,4
+2026,9235167,06,TETUAN,Circuito deportivo elemental,OPERATIVO,11
+2026,9237040,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,9
+2026,9237483,12,USERA,Circuito deportivo elemental,OPERATIVO,9
+2026,9243145,12,USERA,Circuito deportivo elemental,OPERATIVO,10
+2026,9259976,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,7
+2026,9261936,02,ARGANZUELA,Circuito deportivo elemental,OPERATIVO,10
+2026,9277882,15,CIUDAD LINEAL,Circuito deportivo elemental,OPERATIVO,19
+2026,9293991,10,LATINA,Circuito deportivo elemental,OPERATIVO,5
+2026,9294001,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,10
+2026,9294501,12,USERA,Circuito deportivo elemental,OPERATIVO,9
+2026,9295425,12,USERA,Circuito deportivo elemental,OPERATIVO,9
+2026,9187084,10,LATINA,Circuito deportivo elemental,OPERATIVO,9
+2026,9160067,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,8
+2026,9536979,12,USERA,Circuito deportivo elemental,OPERATIVO,11
+2026,9536980,12,USERA,Circuito deportivo elemental,OPERATIVO,9
+2026,9536981,12,USERA,Circuito deportivo elemental,OPERATIVO,11
+2026,9391954,12,USERA,Circuito deportivo elemental,OPERATIVO,8
+2026,9263613,01,CENTRO,Circuito deportivo elemental,OPERATIVO,18
+2026,9269361,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,7
+2026,9403201,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,6
+2026,9403205,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,7
+2026,9652651,18,VILLA DE VALLECAS,Circuito deportivo elemental,OPERATIVO,5
+2026,9438309,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,10
+2026,9438374,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,12
+2026,9837309,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,6
+2026,9503906,11,CARABANCHEL,Circuito deportivo elemental,OPERATIVO,6
+2026,9536964,12,USERA,Circuito deportivo elemental,OPERATIVO,7
+2026,9536978,12,USERA,Circuito deportivo elemental,OPERATIVO,6
+2026,9646119,12,USERA,Circuito deportivo elemental,OPERATIVO,8
+2026,9646124,12,USERA,Circuito deportivo elemental,OPERATIVO,8
+2026,9836973,10,LATINA,Circuito deportivo elemental,OPERATIVO,8
+2026,9492616,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,5
+2026,9492866,05,CHAMARTIN,Circuito deportivo elemental,OPERATIVO,3
+2026,9492997,05,CHAMARTIN,Circuito deportivo elemental,OPERATIVO,15
+2026,9494172,06,TETUAN,Circuito deportivo elemental,OPERATIVO,6
+2026,9591308,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,6
+2026,9591399,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,6
+2026,9592149,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,8
+2026,9599942,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,8
+2026,9945244,01,CENTRO,Circuito deportivo elemental,OPERATIVO,6
+2026,9396658,15,CIUDAD LINEAL,Circuito deportivo elemental,OPERATIVO,5
+2026,9397047,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,10
+2026,9397076,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,12
+2026,9599976,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,7
+2026,9646098,16,HORTALEZA,Circuito deportivo elemental,OPERATIVO,11
+2026,9743643,12,USERA,Circuito deportivo elemental,OPERATIVO,9
+2026,9868458,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,5
+2026,9868464,13,PUENTE DE VALLECAS,Circuito deportivo elemental,OPERATIVO,5
+2026,9600060,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,6
+2026,9989623,08,FUENCARRAL-EL PARDO,Circuito deportivo elemental,OPERATIVO,3
+2026,9946212,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,6
+2026,9946499,17,VILLAVERDE,Circuito deportivo elemental,OPERATIVO,9

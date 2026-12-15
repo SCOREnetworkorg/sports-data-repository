@@ -1,0 +1,53 @@
+---
+title: "Madrid municipal sports area records, 2025 and 2026"
+author: "Zuch Huang"
+date: "December 15, 2026"
+description: "Two public inventories of Madrid sports areas. Students use exact identifiers and a full join to test how roster changes affect a district comparison."
+categories:
+  - data wrangling
+  - exploratory data analysis
+  - missing data
+---
+
+## Motivation
+
+Where does a public sports area directory change the most between releases?
+Start with Madrid's municipal inventory of outdoor sports areas. The city's
+2025 and December 2026 files have 294 and 309 records. Comparing the totals
+suggests a net addition of 15 directory records. Matching the codes reveals
+255 records in both files, 39 only in the earlier file, and 54 only in the
+later one. Moncloa-Aravaca accounts for 38 of the 39 earlier-only records.
+The counts describe directory coverage. A site visit or confirmation from the
+city would be needed to establish whether a facility opened or closed.
+
+## Data
+
+One row is one municipal area record in one release. The primary key is
+`(snapshot_year, record_id)`. Read the identifiers as text so that matching
+keeps their original representation. Empty strings in descriptive fields
+preserve the corresponding missing source values. Each record describes an
+area that can contain multiple sports elements.
+
+| Variable | Description |
+|---|---|
+| snapshot_year | Catalog year of the municipal CSV |
+| record_id | Municipal record identifier from `ID` |
+| district_code | District code as supplied by the city |
+| district | District name from the selected snapshot |
+| classification | Municipal sports area classification |
+| recorded_status | Status label in the municipal inventory |
+| listed_elements | Reported number of elements at that area |
+
+: [madrid_sports_area_snapshots.csv](../data/madrid_sports_area_snapshots.csv)
+
+## Questions
+
+1. Use a full join or set operations to count the codes found in both snapshots and only one snapshot. Reconcile the two file totals from those three counts.
+2. For the records only in 2025, use the district code from that release. What proportion are in Moncloa-Aravaca? Compare with the 2025 share of all records in that district.
+3. What additional data would you need to estimate the change in accessible training space? Consider operating hours, inventory scope, and opening or closure dates.
+
+## Sources and reproduction
+
+Ayuntamiento de Madrid, [Áreas de actividades deportivas](https://datos.madrid.es/dataset/300390-0-areas-deportivas), files dated December 31, 2025 and December 4, 2026, retrieved December 8, 2026. Data available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The teaching file selects seven fields and stacks the two releases. The conversion script and independent [snapshot explorer with both archived source CSVs](https://spreadsheettoapp.ai/case-studies/madrid-sports-areas) allow students to check the full join against the exact original files or download the Moncloa-Aravaca example.
+
+Zuch Huang is a developer at Spreadsheet to App. Codex assisted with checking the example and formatting this submission.
