@@ -1,0 +1,77 @@
+---
+title: Electronic Line Calling in Professional Tennis (2017-2026)
+author: Live Tennis API
+date: December 17, 2026
+description: How lines were called at the top professional tennis events, by tournament and season, from 2017 to 2026.
+categories:
+  - Proportions
+  - Two-way tables
+  - Data visualization
+  - Missing data
+  - Exploratory data analysis
+---
+
+## Motivation
+
+For most of tennis history a human line judge called whether a ball landed in or out. That is changing fast. Live electronic line calling (ELC), where cameras track the ball and an automated voice makes every call, has spread across the professional tours. Every ATP Tour event has used it, with no line judges, since the start of 2025. Three of the four Grand Slams now call every line electronically. Roland Garros is the one that still uses human line judges on clay.
+
+This dataset records how lines were called, event by event and season by season, at the top of the sport from 2017 to 2026. Students can measure how quickly line judges gave way to machines and compare how fast each tour moved. The season-by-season adoption curve is a clean time series to plot.
+
+It also carries a confidence level on every row, because the history is uneven. Some events state plainly how they called lines in a given year. For others the only source is a tour-wide rule, or no trusted source exists at all. So the data is a good setting to teach what to do with missing or uncertain values. Treating every row as equally solid would give students the wrong answer.
+
+## Data
+
+Each row is one event, in one season, for one tour. There are 278 rows covering 38 events from 2017 to 2026. Events that were not held, such as Wimbledon 2020, have no row.
+
+Missingness is coded, not hidden. The `confidence` column is `confirmed`, `inferred` or `unknown`. A row is `unknown` when no trusted source was found, and those rows always have `line_calling` set to `unknown` too (78 rows). The `elc_system` field is blank when the source names no system, and `source_date` is blank when no date on the source can be trusted.
+
+| Variable           | Description                                                                                                               |
+|--------------------|---------------------------------------------------------------------------------------------------------------------------|
+| `event`            | Tournament name.                                                                                                          |
+| `tour`             | `ATP`, `WTA`, `combined` for the Grand Slams (one row for both tours), or `team` for team events.                          |
+| `season`           | Year the event was played.                                                                                               |
+| `surface`          | `Hard`, `Hard (indoor)`, `Clay` or `Grass`.                                                                               |
+| `line_calling`     | How lines were called: `line_judges`, `challenge_system`, `elc_some_courts`, `elc_all_courts` or `unknown`. See below.     |
+| `elc_system`       | The electronic system named by the source: `Hawk-Eye`, `Hawk-Eye Live`, `FoxTenn` or `Bolt6`. Blank when none is named.    |
+| `challenge_review` | `yes`, `no` or `unknown`. Could players challenge a call or ask for a review?                                              |
+| `notes`            | A short plain note on the row.                                                                                            |
+| `source_url`       | The page that supports the row.                                                                                          |
+| `source_title`     | The title of that page. A wire service credit sometimes follows in brackets, such as (Associated Press).                  |
+| `source_date`      | The publication date shown on the source page, as `YYYY-MM-DD`. Blank when no date can be trusted.                        |
+| `confidence`       | `confirmed`, `inferred` or `unknown`. See below.                                                                          |
+
+: [line_calling.csv](../data/line_calling.csv)
+
+### How to read `line_calling`
+
+- `line_judges`: human line judges and no electronic challenge.
+- `challenge_system`: human line judges, with an electronic review players could request on some or all courts.
+- `elc_some_courts`: live electronic calling on some courts and line judges on others.
+- `elc_all_courts`: live electronic calling on every court, with no line judges.
+- `unknown`: no trusted source was found for that row.
+
+### How to read `confidence`
+
+- `confirmed`: a source published during or after the event states it for that event and season.
+- `inferred`: the source is a tour-wide rule, or an announcement made before the event, or it describes an adjacent season. The note says which.
+- `unknown`: no supporting source. These rows always have `line_calling` set to `unknown`.
+
+## Questions
+
+1.  What share of events in 2026 called every line electronically (`elc_all_courts`)? Compare it with 2017.
+
+2.  Build a two-way table of `line_calling` against `tour`. Among rows where `line_calling` is known, what proportion of ATP events used full electronic calling? How does that compare with WTA events and the Grand Slams, and which tour moved first?
+
+3.  Plot the share of `elc_all_courts` events by `season` to see the adoption curve. If you include the `unknown` rows in the denominator, the share appears to dip around 2022 to 2024. If you drop them and use only known rows, the curve rises steadily. Which picture is honest, and why does the choice matter?
+
+4.  Treat the `unknown` rows as missing data. Recompute the 2024 share of full electronic calling three ways. First use known rows only. Then count every unknown as not electronic, a lower bound. Then count every unknown as electronic, an upper bound. How wide is the range? Repeat for 2026, and explain why the range is so much narrower there.
+
+5.  Use a chi-square test of association on the two-way table of full electronic calling (yes or no) against `tour`, on known rows. Is there evidence that adoption differed by tour?
+
+## References
+
+Live Tennis API (2026). *Electronic line calling in professional tennis, by tournament and season*. Version 1.0.1. Zenodo. <https://doi.org/10.5281/zenodo.24181456>
+
+The dataset, its documentation and a validator are on GitHub at <https://github.com/livetennisapi/tennis-line-calling>, and a readable overview is at <https://livetennisapi.com/data/tennis-line-calling>.
+
+Data available under the Creative Commons Attribution 4.0 license (CC BY 4.0).
